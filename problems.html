@@ -9,11 +9,14 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>代码评测</a><ul><li><a href="index.html">概览</a></li><li><a href="problems.html" aria-current="page">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="custom.html">自定义评测</a></li><li><a href="report-2026-11-03.pdf">报告</a></li></ul></div></nav>
+<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>代码能力评测 · CODING BENCH</em></span></a><ul><li><a href="index.html">概览</a></li><li><a href="problems.html" aria-current="page">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="custom.html">自定义评测</a></li><li><a href="reports.html" class="cta">报告</a></li></ul></div></nav>
 <main>
+<section class="hero small"><div class="wrap">
+<p class="kicker">Problems · 题目</p><h1>题目</h1>
+<p class="lead">五档共 112 题。L1–L4 是 USACO 2024–25、2025–26 两个赛季的铜、银、金、铂金组与 EGOI 2026，组别由真实选手的晋级线划定；L5 是 FrontierCS 算法赛道中没有已知最优解的开放式难题。测试数据与参考解都来自官方发布。</p>
+</div></section>
 <section class="section tight"><div class="wrap">
-<h2>题目</h2>
-<p class="sub">五档共 112 题。L1–L4 是 USACO 2024–25、2025–26 两个赛季的铜、银、金、铂金组与 EGOI 2026，组别由真实选手的晋级线划定；L5 是 FrontierCS 算法赛道中没有已知最优解的开放式难题。测试数据与参考解都来自官方发布。</p>
+
 <div class="tw"><table><thead><tr><th>档位</th><th>来源</th><th class="n">题数</th><th>比赛时间</th><th>作答语言</th><th>计分</th></tr></thead><tbody><tr class="grp"><td class="nw">L1 基础</td><td class="nw">USACO 铜组</td><td class="n">18</td><td class="nw">2024-12 至 2026-02</td><td class="nw">Python 3.11</td><td class="nw">测试点等分</td></tr><tr class="grp"><td class="nw">L2 中等</td><td class="nw">USACO 银组</td><td class="n">19</td><td class="nw">2024-12 至 2026-02</td><td class="nw">Python 3.11</td><td class="nw">测试点等分</td></tr><tr><td class="nw">L3 困难</td><td class="nw">USACO 金组</td><td class="n">21</td><td class="nw">2024-12 至 2026-02</td><td class="nw">C++17</td><td class="nw">测试点等分</td></tr><tr class="grp"><td class="nw"></td><td class="nw">EGOI 2026</td><td class="n">6</td><td class="nw">2026-05</td><td class="nw">C++17</td><td class="nw">子任务取最低分</td></tr><tr class="grp"><td class="nw">L4 顶尖</td><td class="nw">USACO 铂金组</td><td class="n">18</td><td class="nw">2024-12 至 2026-02</td><td class="nw">C++17</td><td class="nw">测试点等分</td></tr><tr class="grp"><td class="nw">L5 开放式</td><td class="nw">FrontierCS</td><td class="n">30</td><td class="nw">题库 v1.1</td><td class="nw">C++17</td><td class="nw">0–100 连续分</td></tr><tr><td>合计</td><td></td><td class="n">112</td><td></td><td></td><td></td></tr></tbody></table></div>
 <p class="note">USACO 每个组别计划 21 题，建库校验时剔除了没有官方解能通过、有多个合法答案却没有 checker 等无法可靠判分的题。EGOI 2026 的 2 道交互题与 IOI 2026 的题目未纳入。FrontierCS 题库 180 题，按题号均匀抽取 30 题。</p>
 <h3 id="all">全部 112 题</h3>
@@ -25,11 +28,17 @@
 <p class="note">点击一行查看英文原题面、各模型的得分与代码。</p>
 </div></section>
 </main>
-<footer><div class="wrap">
-<p>BAI AI Lab 代码能力阶梯评测 · 数据截至 2026-11-03</p>
-<p>题目来自 USACO、EGOI 2026 与 FrontierCS，题面版权归原作者，本站转载官方英文原文并附原题链接；测试数据不公开。运行与判分用 <a href="https://github.com/BAI-AI-Lab/codingBench">codingBench</a>。</p>
-<p>全部数据：<a href="data/ladder.json">data/ladder.json</a> · 上一版评测：<a href="archive/2026-10-23/index.html">LiveCodeBench 最新 35 题（2026-10-23）</a></p>
+<footer class="ft"><div class="wrap">
+<div class="ft-top">
+<div class="ft-brand"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>代码能力评测 · CODING BENCH</em></span></a>
+<p class="ft-slogan">以人类竞赛组别为难度标尺评测代码能力<br><i>Five tiers · official tests and time limits · per-problem code</i></p></div>
+<div class="ft-col"><h4>页面</h4><a href="index.html">概览</a><a href="problems.html">题目</a><a href="method.html">原理</a><a href="results.html">结果</a><a href="custom.html">自定义评测</a><a href="reports.html">报告</a></div>
+<div class="ft-col"><h4>数据与代码</h4><a href="data/ladder.json">data/ladder.json</a><a href="https://github.com/BAI-AI-Lab/codingBench">codingBench</a><a href="archive/2026-10-23/index.html">上一版评测（2026-10-23）</a></div>
+</div>
+<div class="ft-bottom">
+<p>BAI AI Lab 代码能力阶梯评测 · 数据截至 2026-11-03。题目来自 USACO、EGOI 2026 与 FrontierCS，题面版权归原作者，本站转载官方英文原文并附原题链接；测试数据不公开。</p>
 <p>如有任何问题，联系 <a href="https://alberthx86.github.io/" target="_blank" rel="noopener">Albert Huang</a>。</p>
+</div>
 </div></footer>
 <script src="assets/app.js"></script>
 </body>

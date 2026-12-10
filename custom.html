@@ -9,11 +9,14 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>代码评测</a><ul><li><a href="index.html">概览</a></li><li><a href="problems.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="custom.html" aria-current="page">自定义评测</a></li><li><a href="report-2026-11-03.pdf">报告</a></li></ul></div></nav>
+<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>代码能力评测 · CODING BENCH</em></span></a><ul><li><a href="index.html">概览</a></li><li><a href="problems.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="custom.html" aria-current="page">自定义评测</a></li><li><a href="reports.html" class="cta">报告</a></li></ul></div></nav>
 <main>
+<section class="hero small"><div class="wrap">
+<p class="kicker">Custom runs · 自定义评测</p><h1>自定义评测</h1>
+<p class="lead">在实验室服务器上用 codingBench 的 <code>cb ladder</code> 评测任意 OpenAI 兼容接口的模型，题目、判题与计分与本站相同。模型写的代码会在服务器上执行，所有评测都以无特权用户 <code>bench</code> 运行。</p>
+</div></section>
 <section class="section tight"><div class="wrap">
-<h2>自定义评测</h2>
-<p class="sub">在实验室服务器上用 codingBench 的 <code>cb ladder</code> 评测任意 OpenAI 兼容接口的模型，题目、判题与计分与本站相同。模型写的代码会在服务器上执行，所有评测都以无特权用户 <code>bench</code> 运行。</p>
+
 <h3>准备</h3>
 <ul class="list">
 <li>服务器账号：地址、端口和账号向实验室管理员索取，本站不公开。需要 root 或有 sudo 权限的账号（<code>cb</code> 会切换到 <code>bench</code> 用户运行）。</li>
@@ -66,11 +69,17 @@ cb ladder-report &lt;模型A&gt;/ladder-full &lt;模型B&gt;/ladder-full --out &
 </ul>
 </div></section>
 </main>
-<footer><div class="wrap">
-<p>BAI AI Lab 代码能力阶梯评测 · 数据截至 2026-11-03</p>
-<p>题目来自 USACO、EGOI 2026 与 FrontierCS，题面版权归原作者，本站转载官方英文原文并附原题链接；测试数据不公开。运行与判分用 <a href="https://github.com/BAI-AI-Lab/codingBench">codingBench</a>。</p>
-<p>全部数据：<a href="data/ladder.json">data/ladder.json</a> · 上一版评测：<a href="archive/2026-10-23/index.html">LiveCodeBench 最新 35 题（2026-10-23）</a></p>
+<footer class="ft"><div class="wrap">
+<div class="ft-top">
+<div class="ft-brand"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>代码能力评测 · CODING BENCH</em></span></a>
+<p class="ft-slogan">以人类竞赛组别为难度标尺评测代码能力<br><i>Five tiers · official tests and time limits · per-problem code</i></p></div>
+<div class="ft-col"><h4>页面</h4><a href="index.html">概览</a><a href="problems.html">题目</a><a href="method.html">原理</a><a href="results.html">结果</a><a href="custom.html">自定义评测</a><a href="reports.html">报告</a></div>
+<div class="ft-col"><h4>数据与代码</h4><a href="data/ladder.json">data/ladder.json</a><a href="https://github.com/BAI-AI-Lab/codingBench">codingBench</a><a href="archive/2026-10-23/index.html">上一版评测（2026-10-23）</a></div>
+</div>
+<div class="ft-bottom">
+<p>BAI AI Lab 代码能力阶梯评测 · 数据截至 2026-11-03。题目来自 USACO、EGOI 2026 与 FrontierCS，题面版权归原作者，本站转载官方英文原文并附原题链接；测试数据不公开。</p>
 <p>如有任何问题，联系 <a href="https://alberthx86.github.io/" target="_blank" rel="noopener">Albert Huang</a>。</p>
+</div>
 </div></footer>
 <script src="assets/app.js"></script>
 </body>
